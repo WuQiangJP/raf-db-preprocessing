@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="RAF-DB key facts">
+  <title>RAF-DB key facts</title>
+  <rect width="900" height="292" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328">The dataset in four numbers</text>
+  <text x="28" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">Facts as published by the authors; all reproduced by this toolkit's validation run</text>
+  <rect x="28.0" y="84" width="199.0" height="176" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="44.0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3b6fd4">15,339</text>
+  <text x="44.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">labelled images</text>
+  <text x="44.0" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">of 29,672 collected; the</text>
+  <text x="44.0" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">remainder are unlabelled and</text>
+  <text x="44.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">not released</text>
+  <rect x="243.0" y="84" width="199.0" height="176" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="259.0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3b6fd4">7</text>
+  <text x="259.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">basic emotion classes</text>
+  <text x="259.0" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">12 compound classes exist in</text>
+  <text x="259.0" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">a separate subset</text>
+  <rect x="458.0" y="84" width="199.0" height="176" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="474.0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3b6fd4">5 + 37</text>
+  <text x="474.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">landmarks per image</text>
+  <text x="474.0" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">5 manual, 37 automatic</text>
+  <text x="474.0" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">(Face++)</text>
+  <rect x="673.0" y="84" width="199.0" height="176" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="689.0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3b6fd4">100&#215;100</text>
+  <text x="689.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">aligned crops</text>
+  <text x="689.0" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">originals range from 33 to</text>
+  <text x="689.0" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#59636e">2,147 px wide</text>
+</svg>

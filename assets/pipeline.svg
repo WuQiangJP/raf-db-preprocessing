@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="RAF-DB preprocessing pipeline">
+  <title>RAF-DB preprocessing pipeline</title>
+  <rect width="900" height="380" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328">What the pipeline does</text>
+  <text x="28" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">Six cross-referenced artefacts per image, validated before anything is written</text>
+  <rect x="28" y="84" width="232" height="250" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="42" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">rafdb_basic/</text>
+  <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Image/original      15,339</text>
+  <text x="42" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Image/aligned       15,339</text>
+  <text x="42" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Annotation/manual   15,339</text>
+  <text x="42" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Annotation/auto     15,339</text>
+  <text x="42" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Annotation/bbox     15,339</text>
+  <text x="42" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">EmoLabel labels     15,339</text>
+  <text x="42" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">labels come from the label</text>
+  <text x="42" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">file only &#8212; never folders</text>
+  <line x1="272" y1="209.0" x2="318" y2="209.0" stroke="#59636e" stroke-width="1.6"/>
+  <path d="M 312 203.0 L 322 209.0 L 312 215.0 Z" fill="#59636e"/>
+  <rect x="330" y="84" width="190" height="250" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="344" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">rafdb-prep</text>
+  <circle cx="348" cy="134" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">parse 5-pt landmarks</text>
+  <circle cx="348" cy="160" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">parse 37-pt landmarks</text>
+  <circle cx="348" cy="186" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">parse bbox</text>
+  <circle cx="348" cy="212" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">parse gender/race/age</text>
+  <circle cx="348" cy="238" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">decode + hash images</text>
+  <circle cx="348" cy="264" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">reconcile counts</text>
+  <circle cx="348" cy="290" r="2.6" fill="#3b6fd4"/>
+  <text x="360" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">flag duplicates</text>
+  <line x1="532" y1="209.0" x2="578" y2="209.0" stroke="#59636e" stroke-width="1.6"/>
+  <path d="M 572 203.0 L 582 209.0 L 572 215.0 Z" fill="#59636e"/>
+  <rect x="590" y="84" width="282" height="54" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="604" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1f2328">imagefolder/</text>
+  <text x="604" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">train/ + test/ by class &#183; ready to load</text>
+  <rect x="590" y="147" width="282" height="54" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="604" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1f2328">metadata/samples.csv</text>
+  <text x="604" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">labels, bbox, attributes &#183; one row per image</text>
+  <rect x="590" y="210" width="282" height="54" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="604" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1f2328">metadata/landmarks.csv</text>
+  <text x="604" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">5 + 37 points, long form &#183; pandas / DuckDB</text>
+  <rect x="590" y="273" width="282" height="54" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="604" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1f2328">reports/validation.json</text>
+  <text x="604" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">counts reconciled &#183; machine readable</text>
+</svg>

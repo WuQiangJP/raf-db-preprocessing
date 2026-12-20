@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rafdb-prep"
+version = "0.1.0"
+description = "Preprocess the RAF-DB facial expression dataset into metadata tables and a training-ready ImageFolder tree"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "WuQiangJP" }]
+keywords = [
+  "raf-db",
+  "rafdb",
+  "facial-expression-recognition",
+  "emotion-recognition",
+  "fer",
+  "dataset-preprocessing",
+  "imagefolder",
+  "pytorch",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["pillow>=9.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/WuQiangJP/raf-db-preprocessing"
+"Dataset source" = "http://www.whdeng.cn/RAF/model1.html"
+"Bug tracker" = "https://github.com/WuQiangJP/raf-db-preprocessing/issues"
+
+[project.scripts]
+rafdb-prep = "rafdb_prep.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

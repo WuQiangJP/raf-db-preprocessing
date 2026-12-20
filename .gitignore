@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Task scratch space -- never commit
+.tmp/
+
+# Dataset payloads: RAF-DB is non-commercial research only and must not be
+# redistributed. Raw archives, extracted images and every derived table stay out
+# of git -- the metadata CSVs are extracts of the publisher's annotations, which
+# the terms forbid redistributing ("any portion of the images and any portion of
+# derived data"). Nothing under data/ is ever committed.
+data/
+*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
